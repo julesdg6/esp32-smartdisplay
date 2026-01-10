@@ -39,7 +39,7 @@
 ## Supported boards
 
 These Sunton boards have an LCD display and most of them have a touch interface.
-More information, data sheets, ordering information etc. can be found at [Sunton Boards information](https://github.com/rzeldent/platformio-espressif32-sunton).
+More information, data sheets, ordering information etc. can be found at [Sunton Boards information](https://github.com/julesdg6/platformio-espressif32-sunton).
 
 - N = No touch
 - R = Resistive touch
@@ -81,7 +81,7 @@ However, when working with these libraries, I found out that these libraries had
 This library depends on:
 
 - [LVGL](https://registry.platformio.org/libraries/lvgl/lvgl), currently version 9.1.0
-- [platformio-espressif32-sunton](https://github.com/rzeldent/platformio-espressif32-sunton)
+- [platformio-espressif32-sunton](https://github.com/julesdg6/platformio-espressif32-sunton)
 
 > [!NOTE]
 > This library uses the newly introduced esp_lcd_panel interfaces. This should provide some support in the future for updates and new boards. These drivers are provided by Espressif and have already been copied and included to this library.
@@ -97,7 +97,7 @@ This demo provides:
 - User Interface created using the SquareLine Studio GUI generator.
 - Read the CdS (light sensor)
 - Control of the LEDs
-- Works for all known Sunton boards (and more): see [Sunton Boards information](https://github.com/rzeldent/platformio-espressif32-sunton)
+- Works for all known Sunton boards (and more): see [Sunton Boards information](https://github.com/julesdg6/platformio-espressif32-sunton)
 - Full source code
 
 The next sections will guide you though the process of creating an application. However, knowledge of PlatformIO, C/C++ and LVGL is required!
@@ -115,7 +115,7 @@ Make sure you have PlatformIO installed and functional. Follow the documentation
 
 ### Step 2: Boards definitions
 
-The board definitions required for this library are defined in the boards library [platformio-espressif32-sunton](https://github.com/rzeldent/platformio-espressif32-sunton). This library must reside in the `<project>/boards` directory so PlatformIo will automatically recognize these boards.
+The board definitions required for this library are defined in the boards library [platformio-espressif32-sunton](https://github.com/julesdg6/platformio-espressif32-sunton). This library must reside in the `<project>/boards` directory so PlatformIo will automatically recognize these boards.
 
 **It is recommended to use `git clone --recurse-submodules` to include these board definitions automatically.**
 
@@ -127,11 +127,11 @@ git submodule update
 ```
 
 > [!TIP]
-> If you already have a project, clone it with the `git clone --recurse-submodules`. If creating a new project, use `git submodule add https://github.com/rzeldent/platformio-espressif32-sunton.git boards` to add them to your project as a submodule.
+> If you already have a project, clone it with the `git clone --recurse-submodules`. If creating a new project, use `git submodule add https://github.com/julesdg6/platformio-espressif32-sunton.git boards` to add them to your project as a submodule.
 
 ### Step 3: Create a new project
 
-Use the standard PlatformIO create project to start a new project. When using a new PlatformIO installation these boards, defined in [platformio-espressif32-sunton](https://github.com/rzeldent/platformio-espressif32-sunton), are not present. Just use a known ESP32 board and correct this later in the platformIO file.
+Use the standard PlatformIO create project to start a new project. When using a new PlatformIO installation these boards, defined in [platformio-espressif32-sunton](https://github.com/julesdg6/platformio-espressif32-sunton), are not present. Just use a known ESP32 board and correct this later in the platformIO file.
 
 Optionally, you can copy the boards definition to the `<home>/.platformio\platforms\espressif32\boards` directory to have them always available but it is probably easier to create the project, add the boards as a git submodule and change the board afterwards. For each supported board there is a board definition.
 
